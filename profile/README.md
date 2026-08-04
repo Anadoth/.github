@@ -16,7 +16,7 @@ The name also echoes Anathoth — the hometown of the prophet Jeremiah. As Israe
 
 Anadoth is a community, not a product. The domain is spiritual formation, and the work takes whatever form serves it: practices, tools, documents. We build things that work for us, we are formed in the building of them, and we share what works with the world.
 
-Our aim is to be formed in the image of God, explicitly resisting the pull to conform to the pattern of this world (Romans 12:2). Almost everything made in the world is pulled by a gravity it never chose. For software the pull is toward growth, retention, stickiness, the optimization of human beings into metrics. For practices it wears different clothes and does the same work: hierarchy, assets, credentials, program, brand — each step individually reasonable, the aggregate a betrayal. The work done here makes no money and exists only to help people move toward God, which removes that gravity entirely and frees us to build in a fundamentally different way: things made to point past themselves, to prize restraint, to serve presence rather than capture it, and to form the people who make them.
+Our aim is to be formed in the image of God, explicitly resisting the pull to conform to the pattern of this world (Romans 12:2). For software, the world pulls toward growth, retention, stickiness, the optimization of human beings into metrics. For practices, the world pulls toward hierarchy, credentialing, branding, a program to be completed. The work done here exists only to help people move toward God, which removes that pull and frees us to build in a fundamentally different way: things made to point past themselves, to prize restraint, to serve presence rather than capture it, and to form the people who make them.
 
 Our priorities:
 
@@ -31,7 +31,7 @@ This is what the name asks of us. Da'ath is participatory knowing — the soul m
 
 ## The foundation, and the open door
 
-Anadoth is founded on **agape** — self-giving love that seeks the other's good — as defined by Jesus and the Bible. References to Jesus and to Scripture are always fair game here.
+Anadoth is founded on **agape** (1 John 4:16) — self-giving love that seeks the other's good — as defined by Jesus and the Bible. References to Jesus and to Scripture are always fair game here.
 
 People of other faiths, including atheists and agnostics, are genuinely welcome, provided they are at peace with our foundation — comfortable with explicit reference to Jesus and the Bible as part of the conversation. You are free to bring other perspectives in as voices that enrich the discussion — a quote from the Quran, an insight from another tradition. But that openness has a limit. If another truth claim ever conflicts with our core, then agape as defined by Jesus and Scripture, to the best of our understanding, remains the foundation for making decisions.
 
