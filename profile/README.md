@@ -1,40 +1,47 @@
 # Anadoth
 
-*A community building toward God — together, in a different spirit.*
+*A community building practices and tools for spiritual formation — knowing God, being known by Him, and being formed in His image.*
 
 ---
 
 ## The name
 
-**Anadoth** means *toward deep, covenantal, participatory knowing of God.* This coinage comes from two roots: *ana* — upward, toward — and *da'ath*, the Hebrew word for knowing, which Scripture uses for the most intimate kind of knowledge: the covenantal, participatory knowing of relationship rather than the cool grasp of information. *Da'ath* is the knowing God says he desires more than sacrifice. To move *toward da'ath* is to move toward being known by God and knowing him in return — not as an object studied, but as a presence met. That ascent is the whole aim of the house.
+**Anadoth** means *toward deep, covenantal, participatory knowing of God.* This coinage comes from two roots: *ana* — upward, toward — and *da'ath*, the Hebrew word for knowing, which Scripture uses for the most intimate kind of knowledge: the covenantal, participatory knowing of relationship rather than the cool grasp of information. Da'ath is the knowing God says he desires more than sacrifice. To move toward da'ath is to move toward being known by God and knowing him in return — not as an object studied, but as a presence met. That ascent is the whole aim of the house.
 
-The name also echoes Anathoth — the hometown of the prophet Jeremiah. As Israel was being carried into exile and Jerusalem was falling, God told Jeremiah to buy a field in Anathoth: a deed signed, witnessed, and sealed in a clay jar, as a sign that the exile was not the end. Houses and fields and vineyards shall again be bought in this land. Hope and a future remained. Anadoth was founded in the same spirit, in its own season of cultural fraying — and whatever season you read this in, the posture holds: the work here is the buying of a field, a durable thing built in a time of decline, as a sign that there is a future worth building toward.
+The name also echoes Anathoth — the hometown of the prophet Jeremiah. As Israel was being carried into exile and Jerusalem was falling, God told Jeremiah to buy a field in Anathoth: a deed signed, witnessed, and sealed in a clay jar, as a sign that the exile was not the end. Houses and fields and vineyards shall again be bought in this land. Hope and a future remained. Anadoth was founded in the same spirit, in its own season of cultural fraying — and whatever season you read this in, the posture holds: the work here is an investment in the future, as a sign that there is a future worth building toward.
 
 ---
 
-Anadoth is not, first, a product. It is a **community** — people who gather to build things that help one another, and anyone who joins, move toward God. The building is real and the things built are real, but they are not the point. **The community, formed and forming, is the point.** Any project that succeeds is icing on the cake.
+## The work
 
-That ordering is the whole disposition of the house. Almost everything made in the world — software especially — is pulled by a gravity it never chose toward growth, retention, stickiness, the optimization of human beings into metrics. The work done here makes no money and exists only to help people move toward God, which removes that gravity entirely and frees us to build in a fundamentally different way: things made to **point past themselves**, to **prize restraint**, to **serve presence rather than capture it** — and, above all, to form the people who make them.
+Anadoth is a community, not a product. The domain is spiritual formation, and the work takes whatever form serves it: practices, tools, documents. We build things that work for us, we are formed in the building of them, and we share what works with the world.
 
-## The work, in order of what matters
+Our aim is to be formed in the image of God, explicitly resisting the pull to conform to the pattern of this world (Romans 12:2). Almost everything made in the world is pulled by a gravity it never chose. For software the pull is toward growth, retention, stickiness, the optimization of human beings into metrics. For practices it wears different clothes and does the same work: hierarchy, assets, credentials, program, brand — each step individually reasonable, the aggregate a betrayal. The work done here makes no money and exists only to help people move toward God, which removes that gravity entirely and frees us to build in a fundamentally different way: things made to point past themselves, to prize restraint, to serve presence rather than capture it, and to form the people who make them.
 
-- **The community** — those who gather, the relationships among them, and who they all become. This is the core. A community formed around a particular way of pursuing God can outlast any project, fork, rebuild, and carry its convictions into a hundred other works. Projects are artifacts; artifacts decay. The community is the durable thing.
-- **The reasoning** — the carefully-argued conviction behind every choice we make (*why* restraint, *why* point-beyond, *why* be suspicious of our own maps). The reasoning is not buried in the docs; it is the soul of the house, and the thing that forms the people who build here.
-- **The projects** — the real, particular works the community gathers around and builds well. They matter, and we build them with care — but a project is the campfire, not the purpose. The purpose is who gathers, and who they become.
+Our priorities:
 
-## The deepest aim: forming the people who build
+- **Formation** the end that everything else here serves. Even the practices are means: a practice that stopped forming people would be changed or abandoned.
+- **The community** — those who gather, the relationships among them, and who they all become.
+- **The projects** — the real, particular works the community gathers around and builds well. A project may be a practice, software, a document, or something we have not thought of yet. Each is a means to spiritual formation, both in the way we build it and the way we use or practice it. Projects should never become ends that we compromise our values to serve.
+- **The reasoning** — the carefully-argued conviction behind every choice we make (*why* restraint, *why* point-beyond, *why* be suspicious of our own maps). The reasoning itself is a practice that forms the people who build here.
 
-The most unusual thing here is not what any project does for the people who use it, but what the work does for **the people who make it.** This whole effort is an exercise in resisting the default — at every decision, the easy, optimizing, self-aggrandizing move is on the table, and the discipline is to choose against it for reasons we can articulate, in the same spirit of agape the work is meant to carry. Many of us have never encountered a coherent alternative: work made to point past itself rather than to capture and accumulate. Spend real time here and you cannot unsee it; you carry the spirit into everything else you touch.
+This whole effort is an exercise in resisting the default — at every decision, the easy, optimizing, self-aggrandizing move is on the table, and the discipline is to choose against it for reasons we can articulate, in the same spirit of agape the work is meant to carry. Many of us have never encountered a coherent alternative to the pattern of this world: work made to point past itself rather than to capture and accumulate. Spend real time here and you cannot unsee it; you carry the spirit into everything else you touch.
 
-We do not announce this or recruit for it. A community coalesces around real work done in a real spirit, not around a stated mission — to declare "we are a formation community" would itself be the error of mistaking the map for the territory. The way to build it is to do the work with such evident integrity of spirit, and to make the reasoning so visible, that the right people recognize something they have been hungry for — and then to tend what gathers with care.
-
-This is what the name asks of us. *Da'ath* is participatory knowing — the soul met as a presence, not grasped as an object — and that is precisely the knowing the optimizing default destroys, replacing the living encounter with a legible model of it. To build *toward da'ath* is to build against that grain: to make things that return a person to the presence rather than the map, and to be, ourselves, a community that knows one another that way.
+This is what the name asks of us. Da'ath is participatory knowing — the soul met as a presence, not grasped as an object — and that is precisely the knowing the optimizing default destroys, replacing the living encounter with a legible model of it. To build toward da'ath is to build against that grain: to make things that return a person to the presence rather than the map, and to be, ourselves, a community that knows one another that way.
 
 ## The foundation, and the open door
 
-Anadoth is founded on **agape** — self-giving love that seeks the other's good — and on **Jesus and the Bible** as the foundation for how the community thinks and decides. This is explicit and unhidden. References to Jesus and to Scripture are always fair game here; they are foundational, not incidental.
+Anadoth is founded on **agape** — self-giving love that seeks the other's good — as defined by Jesus and the Bible. References to Jesus and to Scripture are always fair game here.
 
-**The door is open.** People of other faiths, including atheists and agnostics, are genuinely welcome, provided they are at peace with our foundation — comfortable with explicit reference to Jesus and the Bible as part of the conversation. You are free to bring other perspectives in as *voices* that enrich the discussion — a quote from the Quran, an insight from another tradition. But agape and Scripture remain the foundation for making decisions. This is not neutral ground where all frameworks weigh equally, and it is not closed to anyone willing to build alongside that foundation. A clear center, an open door: hospitable to all who are at peace with it, honest about what it is.
+People of other faiths, including atheists and agnostics, are genuinely welcome, provided they are at peace with our foundation — comfortable with explicit reference to Jesus and the Bible as part of the conversation. You are free to bring other perspectives in as voices that enrich the discussion — a quote from the Quran, an insight from another tradition. But that openness has a limit. If another truth claim ever conflicts with our core, then agape as defined by Jesus and Scripture, to the best of our understanding, remains the foundation for making decisions.
+
+Using Scripture to win an argument should be rare. Everyone should have the humility to recognize that they could be wrong, even about their deepest beliefs. Everyone should have the grace to realize that someone they disagree with, even vehemently, may be right.
+
+That does not mean all truth claims are equal. A community that commits to nothing cannot form anyone toward anything.
+
+We offer a clear center and an open door: honest about what we are built on, and as accommodating of everything else as we can be.
+
+*See [`FOUNDATION`](https://github.com/anadoth/.github/blob/main/docs/FOUNDATION.md) for more on how we hold this tension and what the center costs.*
 
 ## The first project: The Call
 
@@ -42,7 +49,7 @@ The first thing this community is building is **[The Call](https://github.com/an
 
 It is also, fittingly, a field bought in a fraying season: a small, durable, person-to-person thing built precisely while the wider culture's capacity to form people toward God is eroding. That is the gesture the name carries — Jeremiah's deed sealed in the jar — made concrete.
 
-Over time, as genuine needs and opportunities are identified, other projects may join it — practices, tools, whatever the work genuinely calls for — each built in the same spirit, each gathering and forming the same kind of community.
+Over time, as genuine needs and opportunities are identified, other projects may join it — practices, software, whatever the work genuinely calls for — each built in the same spirit, each gathering and forming the same kind of community.
 
 ## The coherence
 
