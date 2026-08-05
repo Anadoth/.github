@@ -1,36 +1,19 @@
 # Contributing
 
-*How we build, at Anadoth. Participation here is itself a formation, and the community is the point.*
+*The short version, for now. [`FOUNDATION`](./FOUNDATION.md) says what the house is built on and [`GOVERNANCE`](./GOVERNANCE.md) says how it is held. This is only how work gets proposed and decided day to day.*
 
 ---
 
-Most communities that build things together — open-source houses especially — treat the relationships among their members as incidental to shipping, and measure themselves by output, headcount, and growth. Anadoth inverts this, and the inversion is the whole disposition: **the community is the primary work, and any project that succeeds is icing on the cake.** To care about *how many* contributors or stars, or *how fast* the house grows, would be to import the precise disease the work exists to resist into the body meant to be its cure.
+- **Propose in the open.** Pull requests and written discussion are the reviewable form of "here is what should change, and why." Visible, discussed, reversible.
 
-A few commitments follow from that ordering.
+- **Say why.** The reasoning matters more than the change. A proposal that argues its case against the foundation — and against the pulls named in the [`README`](https://github.com/anadoth/.github/blob/main/profile/README.md) — is doing the real work of the house.
 
-## The reasoning is the artifact
+- **Ordinary direction is yours.** Features, technical choices, the shape of a practice, roadmaps, ordinary disputes — these belong to the people doing the work, not to the guardian. Disagree on the merits and decide together.
 
-The most valuable thing produced here is not any project; it is the body of carefully-reasoned conviction behind the work — the long arguments for *why* restraint, *why* point-beyond, *why* be suspicious of our own maps. That reasoning is what forms the people who build here, so we foreground it rather than bury it. The work is downstream of the reasoning. Expect discussions to spend real time on *why*, not only *what*.
+- **Ask what the work actually requires.** Before narrowing something to people who already agree, test whether the requirement is load-bearing or habit. See "How wide to open the door" in [`FOUNDATION`](./FOUNDATION.md).
 
-## Participation is the formation
+- **Hold the foundation.** Build alongside agape as defined by Jesus and Scripture. Other perspectives are welcome and wanted; the center is what decisions are measured against when they conflict.
 
-The discipline lives in the *practice* of contributing, not in a manifesto on the wall. Contributions are weighed against a real question: **does this point past itself toward presence and toward God, or does it capture and accumulate?** Discussions ask, openly, whether a thing serves encounter or serves engagement. These are the actual criteria by which work proceeds — which means everyone who contributes *practices thinking this way* every time. We are formed by the deciding, not by being told.
+- **Growth is not the measure.** Contributor counts, stars, and activity graphs tell us nothing about whether this is working. We are glad when people arrive, and we will invite them — but the question is always whether real work and real formation are happening, not how many.
 
-## The relationships are the work, not its byproduct
-
-A community where members genuinely know each other, think together about deep things, and are changed by the encounter is itself a small instance of the presence-over-representation spirit everything here seeks to seed. So the relationships and shared formation are not a pleasant side effect of building — they are the building. The projects give us something real and particular to gather around and do well together, because communities coalesce around shared concrete work, not around abstractions. But the gathering is the point.
-
-## Measure by story, never by number
-
-We measure the community the way the work is meant to regard a soul — by story and shape, never by score. A dozen people who genuinely think differently and have formed real relationships are worth more, *by our own aim*, than a thousand drive-by stargazers. Small and real over large and shallow. We grow the community; we do not manufacture it — and we do not optimize it.
-
-## How we work, concretely
-
-- **Propose substantive changes in the open.** Pull requests and design discussions are the written, reviewable form of "here is what I think should change, and why." Visible, discussed, reversible.
-- **Say why.** The reasoning matters more than the change. A proposal that argues its case against the foundation and the principles is doing the real work of the house.
-- **Disagree on the merits, decide together.** Ordinary direction is genuinely yours (see [`GOVERNANCE`](./GOVERNANCE.md)); the foundation is the one thing held in trust. Both are arguable in good faith.
-- **Hold the foundation.** Build alongside agape and Scripture (see [`FOUNDATION`](./FOUNDATION.md)). Bring other voices as guests; keep the center.
-
-## The coherence we're after
-
-The aim is that the work, the way it is done, and the people doing it all embody the same spirit. That coherence — common life, craft, and work all of a piece — is the most persuasive witness the community can offer. It is worth more than any project, and it is built one honest decision at a time.
+This document is deliberately thin. It will grow when the community is large enough to need it to.
