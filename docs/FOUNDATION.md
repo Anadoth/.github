@@ -8,9 +8,10 @@
 
 Anadoth is founded on **agape** — self-giving love that seeks the other's good — as defined by Jesus and the Bible.
 
-> We know and have believed the love which God has for us. God is love, and he who remains in love remains in God, and God remains in him.
+> And so we know and rely on the love God has for us.
+> God is love. Whoever lives in love lives in God, and God in them.
 >
-> — 1 John 4:16
+> 1 John 4:16
 
 That verse is the center stated plainly, and it carries the architecture of the house in a single line. It names love as what God is. It says the way we hold that love is by *coming to know* it — the participatory, covenantal knowing the name of this house points toward. And it says the shape of that knowing is *abiding*: not a conclusion reached but a place remained in. The center, the name, and the endurance the house is built for are all in the same sentence.
 
